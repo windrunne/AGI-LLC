@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react";
+import React from "react";
 
 import "./index.css";
 
@@ -44,6 +44,9 @@ function Header() {
                         </li>
                         <li className="nav-item">
                             <a className="nav-link" href="contact">Contact</a>
+                        </li>
+                        <li className="nav-item">
+                            <a className="nav-link" href="wallet">Wallet</a>
                         </li>
                     </ul>
                     <form className="form-inline my-2 my-lg-0">

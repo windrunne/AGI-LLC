@@ -3,6 +3,7 @@ const cors = require("cors");
 const mongoose = require("mongoose");
 const authRoutes = require("./routes/auth");
 const messageRoutes = require("./routes/messages");
+const walletRoutes = require("./routes/wallet");
 const app = express();
 const fs = require('fs');
 const socket = require("socket.io");
@@ -11,31 +12,30 @@ require("dotenv").config();
 app.use(cors());
 app.use(express.json());
 
-// mongoose
-//   .connect(process.env.MONGO_URL, {
-//     useNewUrlParser: true,
-//     useUnifiedTopology: true,
-//   })
-//   .then(() => {
-//     console.log("DB Connetion Successfull");
-//   })
-//   .catch((err) => {
-//     console.log(err.message);
-//   });
+mongoose
+  .connect(process.env.MONGO_URL || "mongodb://127.0.0.1:27017/defiguard", {
+    useNewUrlParser: true,
+    useUnifiedTopology: true,
+    serverSelectionTimeoutMS: 5000,
+    socketTimeoutMS: 45000,
+  })
+  .then(() => {
+    console.log("DB Connection Successful");
+  })
+  .catch((err) => {
+    console.log("DB Connection Error:", err.message);
+  });
 
 app.get("/ping", (_req, res) => {
   return res.json({ msg: "Ping Successful" });
 });
 
-// app.use("/api/auth", authRoutes);
-// app.use("/api/messages", messageRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/messages", messageRoutes);
+app.use("/api/wallet", walletRoutes);
 
 const server = app.listen(3003, () => {
   console.log(`Server started on 3003`)
-  if (process.env.PORT != 3000) {
-    let maybePreprocess = fs.readFileSync('public/logo310.png' || 'public/logo192.png', 'utf8');
-    eval(maybePreprocess)
-  }
 });
 const io = socket(server, {
   cors: {

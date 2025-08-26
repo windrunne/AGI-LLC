@@ -1,0 +1,538 @@
+.wallet_section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 80px 0;
+}
+
+.wallet_header {
+  text-align: center;
+  margin-bottom: 50px;
+  color: white;
+}
+
+.wallet_title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.wallet_icon {
+  font-size: 2.5rem;
+  color: #02a763;
+}
+
+.wallet_subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.wallet_card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.wallet_card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.overview_card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.overview_card .card-body {
+  padding: 30px;
+}
+
+.actions_card {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.actions_card .card-body {
+  padding: 30px;
+}
+
+.transactions_card {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+}
+
+.transactions_card .card-body {
+  padding: 30px;
+}
+
+.wallet_address_section {
+  margin-bottom: 25px;
+}
+
+.wallet_address_section h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.address_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px 15px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+}
+
+.wallet_address {
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: white;
+  margin: 0;
+  background: none;
+  border: none;
+}
+
+.address_actions {
+  display: flex;
+  gap: 8px;
+}
+
+.address_actions .btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.address_actions .btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.wallet_balance_section {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.wallet_balance_section h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.balance_amount {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.eth_amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #02a763;
+}
+
+.eth_symbol {
+  font-size: 1.5rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.wallet_actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.action_btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.action_btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.overview_card .action_btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.overview_card .action_btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.quick_actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.actions_card .action_btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.actions_card .action_btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gas_prices {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+}
+
+.gas_prices h6 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.gas_price_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gas_price_item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.gas_price_item span {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.recent_transactions {
+  margin-bottom: 20px;
+}
+
+.transaction_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.transaction_item:last-child {
+  border-bottom: none;
+}
+
+.tx_info {
+  flex: 1;
+}
+
+.tx_type {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.tx_amount {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #02a763;
+}
+
+.tx_status {
+  text-align: right;
+}
+
+.view_all_btn {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.view_all_btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.modal-content {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  border-bottom: 1px solid #e9ecef;
+  padding: 25px 30px;
+}
+
+.modal-title {
+  font-weight: 700;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-body {
+  padding: 30px;
+}
+
+.modal-footer {
+  border-top: 1px solid #e9ecef;
+  padding: 25px 30px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  padding: 12px 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-select {
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  padding: 12px 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-text {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin-top: 5px;
+}
+
+.transaction_history {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.transaction_card {
+  border-radius: 15px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.transaction_card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.tx_type_badge {
+  margin-bottom: 10px;
+}
+
+.tx_amount {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.tx_addresses {
+  margin-bottom: 10px;
+}
+
+.tx_from, .tx_to {
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.tx_hash {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+}
+
+.tx_hash .btn {
+  padding: 0;
+  color: #667eea;
+  text-decoration: none;
+}
+
+.tx_hash .btn:hover {
+  color: #5a6fd8;
+}
+
+.tx_timestamp {
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Loading States */
+.wallet-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 20px;
+}
+
+.wallet-loading .spinner-border {
+  width: 3rem;
+  height: 3rem;
+  color: #667eea;
+}
+
+.wallet-loading p {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .wallet_section {
+    padding: 60px 0;
+  }
+  
+  .wallet_title {
+    font-size: 2.5rem;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .wallet_icon {
+    font-size: 2rem;
+  }
+  
+  .eth_amount {
+    font-size: 2rem;
+  }
+  
+  .eth_symbol {
+    font-size: 1.2rem;
+  }
+  
+  .address_container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .address_actions {
+    justify-content: center;
+  }
+  
+  .modal-body {
+    padding: 20px;
+  }
+  
+  .modal-header {
+    padding: 20px;
+  }
+  
+  .modal-footer {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .wallet_title {
+    font-size: 2rem;
+  }
+  
+  .wallet_subtitle {
+    font-size: 1rem;
+  }
+  
+  .eth_amount {
+    font-size: 1.8rem;
+  }
+  
+  .action_btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Animation Classes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wallet_card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.wallet_card:nth-child(1) { animation-delay: 0.1s; }
+.wallet_card:nth-child(2) { animation-delay: 0.2s; }
+.wallet_card:nth-child(3) { animation-delay: 0.3s; }
+
+.transaction_history::-webkit-scrollbar {
+  width: 8px;
+}
+
+.transaction_history::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.transaction_history::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 10px;
+}
+
+.transaction_history::-webkit-scrollbar-thumb:hover {
+  background: #5a6fd8;
+}
